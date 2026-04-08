@@ -1,0 +1,10 @@
+streamlit
+openai
+yfinance
+requests
+pandas
+plotly
+python-dotenv
+firebase-admin
+pyngrok
+
